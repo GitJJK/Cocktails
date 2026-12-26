@@ -1,5 +1,5 @@
 // Bei Änderungen an index.html CACHE-Version erhöhen.
-const CACHE = 'cocktails-v3';
+const CACHE = 'cocktails-v4';
 const ASSETS = ['./', './index.html'];
 
 self.addEventListener('install', e => {
